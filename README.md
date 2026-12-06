@@ -97,7 +97,7 @@
 | Project | Latest release | Published |
 | --- | --- | --- |
 | [ClyTrade](https://github.com/benyamin-git/ClyTrade) | [![v0.9.1](https://img.shields.io/github/v/release/benyamin-git/ClyTrade?include_prereleases&style=flat-square&label=)](https://github.com/benyamin-git/ClyTrade/releases/tag/v0.9.1) | 2026-12-04 |
-| [Kumiho](https://github.com/benyamin-git/Kumiho) | [![v1.5.0](https://img.shields.io/github/v/release/benyamin-git/Kumiho?include_prereleases&style=flat-square&label=)](https://github.com/benyamin-git/Kumiho/releases/tag/v1.5.0) | 2026-12-04 |
+| [Kumiho](https://github.com/benyamin-git/Kumiho) | [![v1.5.1](https://img.shields.io/github/v/release/benyamin-git/Kumiho?include_prereleases&style=flat-square&label=)](https://github.com/benyamin-git/Kumiho/releases/tag/v1.5.1) | 2026-12-05 |
 | [poker.pot](https://github.com/benyamin-git/poker.pot) | [![v0.2.1](https://img.shields.io/github/v/release/benyamin-git/poker.pot?include_prereleases&style=flat-square&label=)](https://github.com/benyamin-git/poker.pot/releases/tag/v0.2.1) | 2026-12-05 |
 | [ORBYN](https://github.com/benyamin-git/ORBYN) | [![v0.3.0](https://img.shields.io/github/v/release/benyamin-git/ORBYN?include_prereleases&style=flat-square&label=)](https://github.com/benyamin-git/ORBYN/releases/tag/v0.3.0) | 2026-10-14 |
 <!-- releases:end -->
